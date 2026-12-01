@@ -37,7 +37,7 @@ export const hero = {
   proofs: [
     { value: '24-48 h', label: 'entrega estándar' },
     { value: '0 €', label: 'primera recogida' },
-    { value: 'desde 2,90 €', label: 'por camisa' },
+    { value: '2,90 €', label: 'por camisa' },
   ],
   // Tarjetas flotantes del visual
   cards: {
