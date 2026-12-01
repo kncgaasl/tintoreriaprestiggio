@@ -1,0 +1,9 @@
+.benefits { background: radial-gradient(50rem 30rem at 100% 0, rgb(var(--c-glow) / 0.14), transparent 60%), var(--c-dark); }
+.benefits__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgb(255 255 255 / 0.12); border: 1px solid rgb(255 255 255 / 0.12); border-radius: var(--r-lg); overflow: hidden; }
+.benefit { display: grid; gap: 0.8rem; align-content: start; padding: clamp(1.6rem, 3vw, 2.4rem); background: var(--c-dark); transition: background var(--t); }
+.benefit:hover { background: var(--c-dark-2); }
+.benefit__icon { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px; background: rgb(var(--c-glow) / 0.16); color: var(--c-accent-light); margin-bottom: 0.4rem; }
+.benefit h3 { color: #fff; }
+.benefit p { color: rgb(255 255 255 / 0.68); font-size: 0.97rem; }
+@media (max-width: 960px) { .benefits__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 580px) { .benefits__grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,21 @@
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+  border: 1px solid transparent; border-radius: 999px; font-weight: 500; line-height: 1;
+  white-space: nowrap; transition: background var(--t), color var(--t), border-color var(--t), transform var(--t), box-shadow var(--t);
+}
+.btn--md { padding: 0.8rem 1.4rem; font-size: 0.95rem; }
+.btn--lg { padding: 1.05rem 1.8rem; font-size: 1.02rem; }
+.btn svg { transition: transform var(--t); }
+.btn:hover svg { transform: translateX(3px); }
+
+.btn--primary { background: var(--c-accent); color: #fff; box-shadow: 0 8px 20px -10px var(--c-accent); }
+.btn--primary:hover { background: var(--c-accent-strong); transform: translateY(-1px); box-shadow: 0 12px 24px -10px var(--c-accent); }
+
+.btn--secondary { background: transparent; color: var(--c-ink); border-color: var(--c-ink); }
+.btn--secondary:hover { background: var(--c-ink); color: #fff; }
+
+.btn--ghost { background: var(--c-surface); color: var(--c-ink); border-color: var(--c-line); }
+.btn--ghost:hover { border-color: var(--c-ink); }
+
+.btn--light { background: #fff; color: var(--c-dark); }
+.btn--light:hover { background: var(--c-accent-soft); transform: translateY(-1px); }

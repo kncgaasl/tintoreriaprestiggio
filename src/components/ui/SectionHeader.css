@@ -1,0 +1,6 @@
+.sh { display: grid; gap: 1rem; max-width: 46rem; margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.sh--center { margin-inline: auto; text-align: center; justify-items: center; }
+.sh__intro { font-size: var(--fs-lead); color: var(--c-ink-soft); }
+.sh--dark h2 { color: #fff; }
+.sh--dark .eyebrow { color: var(--c-accent-light); }
+.sh--dark .sh__intro { color: rgb(255 255 255 / 0.7); }

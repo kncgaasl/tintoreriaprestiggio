@@ -1,0 +1,5 @@
+.logo { display: inline-flex; align-items: center; gap: 0.7rem; color: var(--c-ink); }
+.logo__text { display: grid; line-height: 1; font-family: var(--font-logo); text-transform: uppercase; }
+.logo__text span { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.22em; opacity: 0.8; }
+.logo__text strong { font-size: 1.45rem; font-weight: 500; letter-spacing: 0.06em; margin-top: 0.12rem; }
+.logo--light { color: #fff; }

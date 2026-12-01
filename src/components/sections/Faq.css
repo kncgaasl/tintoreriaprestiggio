@@ -1,0 +1,18 @@
+.faq__grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.faq .sh { position: sticky; top: calc(var(--nav-h) + 2rem); margin-bottom: 0; }
+.faq-item { border-bottom: 1px solid var(--c-line); }
+.faq-item:first-child { border-top: 1px solid var(--c-line); }
+.faq-item h3 { font-family: var(--font-body); letter-spacing: 0; }
+.faq-item button { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 1.4rem 0; background: none; border: 0; text-align: left; font-size: 1.1rem; font-weight: 500; line-height: 1.35; transition: color var(--t); }
+.faq-item button:hover { color: var(--c-accent); }
+.faq-item__icon { display: grid; place-items: center; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--c-line); transition: transform var(--t), background var(--t), color var(--t), border-color var(--t); }
+.faq-item.is-open .faq-item__icon { transform: rotate(45deg); background: var(--c-accent); color: #fff; border-color: var(--c-accent); }
+/* Acordeón suave con grid-template-rows */
+.faq-item__body { display: grid; grid-template-rows: 0fr; transition: grid-template-rows 0.4s var(--ease); }
+.faq-item.is-open .faq-item__body { grid-template-rows: 1fr; }
+.faq-item__body > div { overflow: hidden; }
+.faq-item__body p { padding: 0 3rem 1.5rem 0; color: var(--c-ink-soft); }
+@media (max-width: 860px) {
+  .faq__grid { grid-template-columns: 1fr; }
+  .faq .sh { position: static; margin-bottom: 1rem; }
+}

@@ -1,0 +1,41 @@
+.contact { background: radial-gradient(50rem 34rem at 0 100%, rgb(var(--c-glow) / 0.16), transparent 60%), var(--c-dark); }
+.contact__grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; }
+.contact__copy { display: grid; gap: 1.3rem; justify-items: start; }
+.contact__copy .eyebrow { color: var(--c-accent-light); }
+.contact__copy h2 { color: #fff; }
+.contact__copy > p { font-size: var(--fs-lead); color: rgb(255 255 255 / 0.72); max-width: 32rem; }
+.contact__perks { display: grid; gap: 0.7rem; }
+.contact__perks li { display: flex; align-items: center; gap: 0.7rem; color: rgb(255 255 255 / 0.9); }
+.contact__perks svg { color: var(--c-accent-light); flex: none; }
+.contact__direct { display: grid; gap: 0.8rem; margin-top: 0.8rem; padding-top: 1.6rem; border-top: 1px solid rgb(255 255 255 / 0.15); width: 100%; }
+.contact__direct > span { font-size: var(--fs-small); color: rgb(255 255 255 / 0.6); }
+.contact__direct > div { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+.contact__call { display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 500; border-bottom: 1px solid rgb(255 255 255 / 0.3); padding-bottom: 2px; transition: border-color var(--t); }
+.contact__call:hover { border-color: #fff; }
+
+/* Formulario */
+.form-card { background: var(--c-surface); color: var(--c-ink); border-radius: var(--r-lg); padding: clamp(1.5rem, 3.5vw, 2.5rem); box-shadow: var(--shadow-lg); }
+.form-card form { display: grid; gap: 1.1rem; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.1rem; }
+.field { display: grid; gap: 0.4rem; align-content: start; }
+.field > span { font-size: 0.85rem; font-weight: 500; }
+.field small { color: var(--c-ink-faint); font-weight: 400; }
+.field input, .field select, .field textarea { width: 100%; padding: 0.8rem 0.95rem; background: var(--c-bg); border: 1px solid var(--c-line); border-radius: var(--r-sm); transition: border-color var(--t), box-shadow var(--t), background var(--t); }
+.field textarea { resize: vertical; min-height: 5rem; }
+.field input::placeholder, .field textarea::placeholder { color: var(--c-ink-faint); }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; background: #fff; border-color: var(--c-accent); box-shadow: 0 0 0 3px var(--c-accent-soft); }
+.field.has-error input { border-color: #b3382c; }
+.field em { font-style: normal; font-size: 0.8rem; color: #b3382c; }
+.form-submit { width: 100%; margin-top: 0.3rem; }
+.form-note { text-align: center; font-size: 0.8rem; color: var(--c-ink-faint); }
+
+.form-success { display: grid; gap: 0.8rem; justify-items: center; text-align: center; padding: 2rem 0; animation: panel-in 0.5s var(--ease); }
+.form-success svg { color: var(--c-accent); }
+.form-success p { color: var(--c-ink-soft); max-width: 24rem; }
+.form-success__reset { margin-top: 0.6rem; background: none; border: 0; color: var(--c-accent); font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+
+@media (max-width: 920px) { .contact__grid { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .field-row { grid-template-columns: 1fr; } }
+
+.form-error { padding: 0.8rem 1rem; font-size: 0.9rem; color: #b3382c; background: #fbeceb; border-radius: var(--r-sm); }
+.btn[disabled] { opacity: 0.6; pointer-events: none; }

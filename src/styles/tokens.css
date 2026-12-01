@@ -1,0 +1,56 @@
+/* ==========================================================
+   TOKENS DE DISEÑO — edita aquí colores, tipografía y espaciados
+   ========================================================== */
+:root {
+  /* Color */
+  --c-bg: #f6f9fc;          /* blanco azulado */
+  --c-bg-alt: #e9f0f6;      /* tono más oscuro, para alternar secciones */
+  --c-surface: #ffffff;
+  --c-ink: #1c2452;         /* índigo profundo del logo (texto) */
+  --c-ink-soft: #4b5575;    /* texto secundario */
+  --c-ink-faint: #7c869f;
+  --c-line: #dbe4ee;
+  --c-accent: #2f6f93;      /* azul acero de las gotas del logo */
+  --c-accent-strong: #235676;
+  --c-accent-soft: #e1eef6; /* tinte para fondos */
+  --c-accent-light: #8fd0ea;/* acento sobre fondo oscuro */
+  --c-glow: 143 208 234;    /* rgb de accent-light, para degradados */
+  --c-leaf: #4f8f2b;        /* verde hoja del logo (acento secundario) */
+  --c-leaf-soft: #e8f2dc;
+  --c-leaf-strong: #3b6e1f;
+  --c-dark: #1a2250;
+  --c-dark-2: #242e66;
+  --c-dark-3: #111739;
+
+  /* Tipografía */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-logo: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+
+  --fs-hero: clamp(2.6rem, 5.4vw + 0.5rem, 4.9rem);
+  --fs-h2: clamp(2rem, 2.6vw + 1rem, 3.2rem);
+  --fs-h3: 1.25rem;
+  --fs-lead: clamp(1.05rem, 0.5vw + 0.95rem, 1.25rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+
+  /* Espaciado y layout */
+  --section-y: clamp(4.5rem, 9vw, 8rem);
+  --container: 1200px;
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --gap: clamp(1rem, 2vw, 1.75rem);
+
+  /* Forma y sombra */
+  --r-sm: 10px;
+  --r-md: 18px;
+  --r-lg: 28px;
+  --shadow-sm: 0 1px 2px rgb(28 36 82 / 0.06);
+  --shadow-md: 0 10px 30px -12px rgb(28 36 82 / 0.18);
+  --shadow-lg: 0 30px 60px -25px rgb(28 36 82 / 0.35);
+
+  /* Movimiento */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --t: 0.25s var(--ease);
+
+  --nav-h: 72px;
+}
