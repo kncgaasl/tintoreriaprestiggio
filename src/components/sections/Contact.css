@@ -39,3 +39,16 @@
 
 .form-error { padding: 0.8rem 1rem; font-size: 0.9rem; color: #b3382c; background: #fbeceb; border-radius: var(--r-sm); }
 .btn[disabled] { opacity: 0.6; pointer-events: none; }
+
+.more { border: 1px dashed var(--c-line); border-radius: var(--r-sm); padding: 0.2rem 0.9rem; }
+.more summary { cursor: pointer; padding: 0.7rem 0; font-size: 0.9rem; font-weight: 500; color: var(--c-accent); list-style: none; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::before { content: '+ '; }
+.more[open] summary::before { content: '− '; }
+.more summary small { color: var(--c-ink-faint); font-weight: 400; }
+.more__body { display: grid; gap: 1rem; padding-bottom: 1rem; }
+.consent { display: flex; gap: 0.7rem; align-items: flex-start; font-size: 0.85rem; color: var(--c-ink-soft); cursor: pointer; }
+.consent input { flex: none; margin-top: 2px; }
+.consent a { color: var(--c-accent); text-decoration: underline; text-underline-offset: 2px; }
+.consent.has-error span { color: #b3382c; }
+.consent__error { font-style: normal; font-size: 0.8rem; color: #b3382c; margin-top: -0.6rem; }

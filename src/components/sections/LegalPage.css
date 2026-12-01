@@ -1,0 +1,9 @@
+.legal { min-height: 100vh; background: var(--c-bg); }
+.legal__top { display: flex; align-items: center; justify-content: space-between; padding-block: 1.5rem; }
+.legal__back { display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.9rem; color: var(--c-ink-soft); }
+.legal__back:hover { color: var(--c-ink); }
+.legal__body { max-width: 46rem; padding-block: 2rem 6rem; display: grid; gap: 1.5rem; }
+.legal__body h1 { font-size: var(--fs-h2); }
+.legal__body h2 { font-size: 1.3rem; margin-bottom: 0.4rem; }
+.legal__body p { color: var(--c-ink-soft); }
+.legal__draft { padding: 0.8rem 1rem; font-size: 0.88rem; color: #7a5a12 !important; background: #fdf3d9; border-radius: var(--r-sm); }

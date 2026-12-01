@@ -1,7 +1,7 @@
 .hero {
   position: relative; overflow: hidden;
   padding-top: calc(var(--nav-h) + clamp(2.5rem, 6vw, 5.5rem));
-  padding-bottom: clamp(4rem, 8vw, 7rem);
+  padding-bottom: clamp(3rem, 5.5vw, 4.5rem);
   background:
     radial-gradient(60rem 36rem at 85% -10%, var(--c-accent-soft), transparent 60%),
     radial-gradient(40rem 30rem at -10% 40%, var(--c-leaf-soft), transparent 60%),

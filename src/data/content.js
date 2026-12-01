@@ -18,9 +18,8 @@ export const site = {
 
 export const nav = {
   links: [
-    { label: 'Servicios', href: '#servicios' },
+    { label: 'Servicios y tarifas', href: '#servicios' },
     { label: 'Cómo funciona', href: '#proceso' },
-    { label: 'Tarifas', href: '#tarifas' },
     { label: 'Para ti', href: '#perfiles' },
     { label: 'Opiniones', href: '#opiniones' },
     { label: 'FAQ', href: '#faq' },
@@ -34,11 +33,11 @@ export const hero = {
   subtitle:
     'Recogemos en su puerta, limpiamos cada fibra con el método que le corresponde y devolvemos en 24-48 h. Para familias, restaurantes y empresas que no pueden perder una mañana en la tintorería.',
   primaryCta: { label: 'Solicitar recogida a domicilio', href: '#contacto' },
-  secondaryCta: { label: 'Ver tarifas y servicios', href: '#tarifas' },
+  secondaryCta: { label: 'Ver tarifas y servicios', href: '#servicios' },
   proofs: [
     { value: '24-48 h', label: 'entrega estándar' },
-    { value: '+6.500', label: 'prendas al mes' },
-    { value: '4,9/5', label: 'valoración media' },
+    { value: '0 €', label: 'primera recogida' },
+    { value: 'desde 2,90 €', label: 'por camisa' },
   ],
   // Tarjetas flotantes del visual
   cards: {
@@ -225,16 +224,14 @@ export const testimonials = {
       items: [
         { quote: 'Mandé un abrigo de ante con una mancha de vino que ya daba por perdida. Volvió en dos días sin rastro de ella y con el tacto intacto.', name: 'Marta S.', role: 'Clienta particular · Villanueva de la Cañada' },
         { quote: 'Tengo dos niños y turnos cambiantes. La recogida en la puerta me ha devuelto un par de horas cada semana. Y avisan antes de llegar.', name: 'Daniel R.', role: 'Cliente particular · Villanueva del Pardillo' },
-        { quote: 'Limpiaron el edredón y la alfombra del salón sin que yo tuviera que mover nada. Precio igual al que me había dicho por teléfono.', name: 'Lucía P.', role: 'Clienta particular · Brunete' },
-      ],
+              ],
     },
     {
       label: 'Hostelería y empresas',
       items: [
         { quote: 'Hace un año que nos entregan la mantelería cada martes y viernes a las 8:00. No hemos fallado un servicio por falta de textil.', name: 'Andrés M.', role: 'Gerente · Restaurante La Brasería' },
         { quote: 'Teníamos tres proveedores para uniformes y facturas distintas. Ahora una ruta, una factura mensual y una persona a la que llamar.', name: 'Elena V.', role: 'Directora · Clínica Dental Almagro' },
-        { quote: 'En la semana de un evento de 300 cubiertos respondieron con un presupuesto en el día y cumplieron la entrega a la hora acordada.', name: 'Jorge T.', role: 'Responsable de sala · Hotel Mirador' },
-      ],
+              ],
     },
   ],
 }
@@ -283,6 +280,8 @@ export const contact = {
     ],
     timeSlots: ['Mañana (9:00–13:00)', 'Tarde (16:00–20:00)', 'Urgente (hoy)'],
     submit: 'Solicitar recogida',
+    consent: 'He leído y acepto la',
+    consentLink: 'política de privacidad',
     success: {
       title: '¡Solicitud recibida!',
       text: 'Le contactaremos en menos de 2 horas laborables para confirmar la recogida.',
@@ -306,8 +305,71 @@ export const footer = {
   address: { street: 'Calle Olivar 1, local 4', city: '28691 Villanueva de la Cañada, Madrid' },
   coverage: ['Villanueva de la Cañada', 'Villanueva del Pardillo', 'Brunete', 'Quijorna', 'Villaviciosa de Odón', 'Boadilla del Monte', 'Valdemorillo'],
   legal: [
-    { label: 'Aviso legal', href: '#' },
-    { label: 'Política de privacidad', href: '#' },
-    { label: 'Cookies', href: '#' },
+    { label: 'Aviso legal', href: '#/aviso-legal' },
+    { label: 'Política de privacidad', href: '#/privacidad' },
+    { label: 'Cookies', href: '#/cookies' },
   ],
+}
+
+/* Comprobador de cobertura. PENDIENTE: confirmar los códigos postales reales de reparto. */
+export const coverage = {
+  eyebrow: 'Cobertura y ubicación',
+  title: '¿Llegamos a tu casa?',
+  intro: 'Escribe tu código postal y te decimos al instante si hay ruta de recogida en tu zona.',
+  zones: [
+    { zip: '28691', name: 'Villanueva de la Cañada' },
+    { zip: '28229', name: 'Villanueva del Pardillo' },
+    { zip: '28690', name: 'Brunete' },
+    { zip: '28692', name: 'Quijorna' },
+    { zip: '28670', name: 'Villaviciosa de Odón' },
+    { zip: '28660', name: 'Boadilla del Monte' },
+    { zip: '28210', name: 'Valdemorillo' },
+  ],
+  mapLabel: 'Ver mapa de la tienda',
+}
+
+/* Calculadora orientativa. Los precios son numéricos para poder sumar. */
+export const estimator = {
+  eyebrow: 'Calcula tu pedido',
+  title: 'Tu pedido, con precio antes de empezar',
+  intro: 'Estimación orientativa con las tarifas de arriba. El precio final se confirma al recoger las prendas.',
+  freeFrom: 25,
+  deliveryFee: 3.5,
+  items: [
+    { id: 'camisa', name: 'Camisa', price: 2.9, qty: 4 },
+    { id: 'traje', name: 'Traje (2 piezas)', price: 12.5, qty: 2 },
+    { id: 'pantalon', name: 'Pantalón / falda', price: 5.5, qty: 0 },
+    { id: 'vestido', name: 'Vestido de fiesta', price: 14, qty: 0 },
+    { id: 'edredon', name: 'Edredón', price: 18, qty: 0 },
+    { id: 'piel', name: 'Chaqueta de piel', price: 38, qty: 0 },
+  ],
+}
+
+/* Textos legales. BORRADOR: sustituir los [corchetes] y revisar con un profesional antes de publicar. */
+export const legal = {
+  'aviso-legal': {
+    title: 'Aviso legal',
+    sections: [
+      { h: 'Titular del sitio web', p: 'Denominación: [razón social o nombre del titular]. NIF/CIF: [NIF]. Domicilio: Calle Olivar 1, local 4, 28691 Villanueva de la Cañada, Madrid. Teléfono: +34 675 742 684. Email: [email de contacto].' },
+      { h: 'Objeto', p: 'Este sitio web ofrece información sobre los servicios de Tintorería Prestiggio y permite solicitar recogidas y presupuestos. Las tarifas mostradas son orientativas y se confirman al recoger las prendas.' },
+      { h: 'Propiedad intelectual', p: 'Los contenidos, el logotipo y el diseño de esta web pertenecen al titular. Queda prohibida su reproducción sin autorización.' },
+    ],
+  },
+  privacidad: {
+    title: 'Política de privacidad',
+    sections: [
+      { h: 'Responsable del tratamiento', p: '[Razón social], NIF [NIF], Calle Olivar 1, local 4, 28691 Villanueva de la Cañada, Madrid. Contacto: [email de contacto].' },
+      { h: 'Finalidad', p: 'Utilizamos los datos que nos facilita en el formulario (nombre, teléfono, código postal y detalles del pedido) únicamente para gestionar su solicitud de recogida o presupuesto y contactar con usted.' },
+      { h: 'Base legal y conservación', p: 'La base legal es su consentimiento y la aplicación de medidas precontractuales a su petición. Conservamos los datos el tiempo necesario para atender la solicitud y cumplir obligaciones legales.' },
+      { h: 'Destinatarios', p: 'Los datos del formulario se envían a nuestro correo mediante el proveedor Web3Forms. No se ceden a terceros salvo obligación legal.' },
+      { h: 'Sus derechos', p: 'Puede ejercer sus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a [email de contacto]. También puede reclamar ante la Agencia Española de Protección de Datos (aepd.es).' },
+    ],
+  },
+  cookies: {
+    title: 'Política de cookies',
+    sections: [
+      { h: 'Uso de cookies', p: 'Esta web no utiliza cookies propias ni de analítica. El mapa de Google Maps solo se carga si usted pulsa «Ver mapa de la tienda»; en ese momento Google puede instalar sus propias cookies.' },
+      { h: 'Cómo gestionarlas', p: 'Puede borrar o bloquear las cookies desde la configuración de su navegador.' },
+    ],
+  },
 }

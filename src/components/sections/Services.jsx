@@ -4,11 +4,12 @@ import Button from '../ui/Button.jsx'
 import Icon from '../ui/Icon.jsx'
 import Reveal from '../ui/Reveal.jsx'
 import SectionHeader from '../ui/SectionHeader.jsx'
+import Estimator from './Estimator.jsx'
 import './Services.css'
 
 export default function Services() {
   return (
-    <section className="section section--alt services" id="tarifas">
+    <section className="section section--alt services" id="servicios">
       <div className="container">
         <SectionHeader eyebrow={services.eyebrow} title={services.title} intro={services.intro} />
         <div className="services__grid">
@@ -25,6 +26,11 @@ export default function Services() {
             </Reveal>
           ))}
         </div>
+
+        <details className="est-toggle">
+          <summary>Calcula el precio de tu pedido</summary>
+          <Estimator />
+        </details>
 
         <Reveal className="delivery">
           <div>

@@ -19,3 +19,10 @@
 
 .btn--light { background: #fff; color: var(--c-dark); }
 .btn--light:hover { background: var(--c-accent-soft); transform: translateY(-1px); }
+
+/* Móviles estrechos: permitir que el texto del botón salte de línea */
+@media (max-width: 420px) {
+  .btn { white-space: normal; text-align: center; line-height: 1.25; }
+  .btn--lg { padding: 0.95rem 1.4rem; }
+  .delivery .btn { width: 100%; }
+}

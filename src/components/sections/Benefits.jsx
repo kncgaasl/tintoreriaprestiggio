@@ -6,7 +6,7 @@ import './Benefits.css'
 
 export default function Benefits() {
   return (
-    <section className="section section--dark benefits" id="servicios">
+    <section className="section section--dark benefits" id="beneficios">
       <div className="container">
         <SectionHeader dark eyebrow={benefits.eyebrow} title={benefits.title} intro={benefits.intro} />
         <ul className="benefits__grid">

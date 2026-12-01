@@ -10,7 +10,7 @@ import './Contact.css'
 // Clave pública de Web3Forms (ver .env.example). Es segura en el frontend.
 const WEB3FORMS_KEY = import.meta.env.VITE_WEB3FORMS_KEY
 
-const empty = { type: contact.form.serviceTypes[0].value, name: '', phone: '', zip: '', slot: contact.form.timeSlots[0], notes: '' }
+const empty = { type: contact.form.serviceTypes[0].value, name: '', phone: '', zip: '', slot: contact.form.timeSlots[0], notes: '', consent: false }
 
 export default function Contact() {
   const [values, setValues] = useState(empty)
@@ -26,6 +26,7 @@ export default function Contact() {
     if (values.name.trim().length < 2) err.name = 'Indique su nombre'
     if (!/^[+\d][\d\s-]{7,}$/.test(values.phone.trim())) err.phone = 'Indique un teléfono válido'
     if (!/^\d{5}$/.test(values.zip.trim())) err.zip = 'Código postal de 5 dígitos'
+    if (!values.consent) err.consent = 'Debe aceptar la política de privacidad'
     return err
   }
 
@@ -72,6 +73,7 @@ export default function Contact() {
           codigo_postal: values.zip,
           franja: values.slot,
           detalles: values.notes || '—',
+          consentimiento_privacidad: 'Aceptado',
         }),
       })
       const data = await res.json()
@@ -139,28 +141,37 @@ export default function Contact() {
                 </label>
               </div>
 
-              <div className="field-row">
-                <label className={`field ${errors.zip ? 'has-error' : ''}`}>
-                  <span>Código postal</span>
-                  <input type="text" inputMode="numeric" autoComplete="postal-code" maxLength={5} value={values.zip} onChange={set('zip')} placeholder="28691" />
-                  {errors.zip && <em>{errors.zip}</em>}
-                </label>
-                <label className="field">
-                  <span>Franja preferida</span>
-                  <select value={values.slot} onChange={set('slot')}>
-                    {contact.form.timeSlots.map((s) => <option key={s}>{s}</option>)}
-                  </select>
-                </label>
-              </div>
-
-              <label className="field">
-                <span>Detalles <small>(opcional)</small></span>
-                <textarea rows={3} value={values.notes} onChange={set('notes')} placeholder="Tipo de prendas, volumen aproximado, manchas…" />
+              <label className={`field ${errors.zip ? 'has-error' : ''}`}>
+                <span>Código postal</span>
+                <input type="text" inputMode="numeric" autoComplete="postal-code" maxLength={5} value={values.zip} onChange={set('zip')} placeholder="28691" />
+                {errors.zip && <em>{errors.zip}</em>}
               </label>
+
+              <details className="more">
+                <summary>Añadir franja horaria y detalles <small>(opcional)</small></summary>
+                <div className="more__body">
+                  <label className="field">
+                    <span>Franja preferida</span>
+                    <select value={values.slot} onChange={set('slot')}>
+                      {contact.form.timeSlots.map((s) => <option key={s}>{s}</option>)}
+                    </select>
+                  </label>
+                  <label className="field">
+                    <span>Detalles</span>
+                    <textarea rows={3} value={values.notes} onChange={set('notes')} placeholder="Tipo de prendas, volumen aproximado, manchas…" />
+                  </label>
+                </div>
+              </details>
+
+              <label className={`consent ${errors.consent ? 'has-error' : ''}`}>
+                <input type="checkbox" checked={values.consent} onChange={(e) => setValues((v) => ({ ...v, consent: e.target.checked }))} />
+                <span>{contact.form.consent} <a href="#/privacidad" target="_blank" rel="noreferrer">{contact.form.consentLink}</a></span>
+              </label>
+              {errors.consent && <em className="consent__error">{errors.consent}</em>}
 
               <Button type="submit" size="lg" icon={<ArrowRight size={18} />} className="form-submit" disabled={sending}>{sending ? 'Enviando…' : contact.form.submit}</Button>
               {submitError && <p className="form-error" role="alert">{submitError}</p>}
-              <p className="form-note">Sus datos solo se usan para gestionar esta solicitud.</p>
+              <p className="form-note">Sus datos solo se usan para gestionar esta solicitud. Respuesta en menos de 2 h laborables.</p>
             </form>
           )}
         </Reveal>

@@ -35,7 +35,7 @@
   --fs-small: 0.875rem;
 
   /* Espaciado y layout */
-  --section-y: clamp(4.5rem, 9vw, 8rem);
+  --section-y: clamp(3.25rem, 6vw, 5.25rem);
   --container: 1200px;
   --gutter: clamp(1.25rem, 4vw, 2.5rem);
   --gap: clamp(1rem, 2vw, 1.75rem);
