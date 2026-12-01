@@ -1,0 +1,86 @@
+Quiero que crees una landing page premium, moderna y orientada a la presentación de servicios y captación de clientes para una tintorería llamada “Tintorería Prestigio”.
+
+Importante:
+- Impleméntala con React + Vite.
+- Usa una estructura limpia, componentes reutilizables y estilos fáciles de editar después (puedes usar Tailwind CSS o CSS Modules bien organizados con variables).
+- La landing debe quedar preparada para iterarla visualmente en el navegador, así que prioriza la claridad en el código, buena organización y facilidad para retocar layout, espaciados, responsive y jerarquía visual.
+
+Contexto del negocio:
+Tintorería Prestigio combina el cuidado artesanal tradicional con maquinaria y procesos innovadores de limpieza ecológica y de precisión. Ofrecemos servicios de altísima calidad con entrega rápida y precios altamente competitivos.
+Servicios principales:
+- Tintorería y lavandería diaria (trajes, camisas, vestidos de fiesta, prendas delicadas).
+- Ropa de hogar, alfombras, cortinas y edredones.
+- Tratamiento especializado en piel, ante y cuero.
+- Servicio de recogida y entrega a domicilio (rutas programadas y urgentes).
+
+Público objetivo:
+- Familias y particulares con poco tiempo que buscan cuidar su ropa y hogar sin desplazarse.
+- Empresas de servicios (oficinas, clínicas, despachos que requieren uniformidad impecable).
+- Restaurantes y hostelería (mantelería, servilletas y uniformes de cocina/sala con rotación constante).
+
+Objetivo principal de la landing:
+Conseguir que el visitante conozca la calidad y amplitud de los servicios, confíe en el proceso y contacte fácilmente para solicitar una recogida a domicilio o pedir un presupuesto a medida.
+
+Propuesta de valor principal:
+Cuidado textil profesional de alta precisión con recogida y entrega a domicilio en tiempo récord, combinando técnicas tradicionales con innovación ecológica a precios justos.
+
+Oferta principal:
+Recogida y entrega a domicilio gratuita en el primer pedido (o tarifa plana especial para empresas y restaurantes).
+
+Tono de marca:
+Cercano pero distinguido, profesional, confiable, eficiente y transparente.
+
+Objetivos de diseño:
+- Estética moderna, limpia, luminosa y premium (inspirada en el diseño editorial y SaaS moderno, evitando el aspecto anticuado de las tintorerías tradicionales).
+- Debe parecer una web real de alto nivel, no una plantilla genérica.
+- Mucha atención a la jerarquía visual, espaciados generosos, contraste y tipografía elegante.
+- Paleta sugerida: blancos puros/rotos, azul marino profundo o gris pizarra para textos, y un color de acento sofisticado (ej. azul cobalto limpio o verde salvia/esmeralda).
+- Responsive real y fluido en desktop, tablet y móvil.
+- Orientada a la conversión.
+
+Estructura obligatoria de la página:
+1. Navbar minimalista con logo, enlaces de navegación suave y botón de contacto rápido.
+2. Hero section potente con titular orientado a beneficio (ahorro de tiempo y cuidado impecable).
+3. Subtítulo convincente que explique qué hacemos y para quién.
+4. CTA principal: “Solicitar recogida a domicilio” (que lleve a un formulario rápido o modal/sección de contacto).
+5. CTA secundaria: “Ver tarifas y servicios”.
+6. Sección de problemas frecuentes del cliente (ej. falta de tiempo para ir a la tintorería, miedo a que estropeen prendas delicadas o de piel, retrasos en la entrega de mantelería en restaurantes).
+7. Sección de beneficios principales y servicios destacados (calidad artesanal + tecnología, rapidez de entrega, precios ventajosos, servicio a domicilio).
+8. Sección de soluciones por perfil / casos de uso:
+   - Para Familias y Particulares (ropa diaria, vestidos, abrigos de piel, edredones y alfombras sin salir de casa).
+   - Para Restaurantes y Hostelería (lavado y planchado industrial de mantelería y uniformes con entregas puntuales).
+   - Para Empresas de Servicios (mantenimiento de uniformes corporativos y textiles de oficina con facturación mensual).
+9. Testimonios reales y creíbles (divididos entre clientes particulares y gerentes de restaurantes/empresas).
+10. Sección de Preguntas Frecuentes (FAQ) con acordeón interactivo (tiempos de entrega, zonas de reparto, tratamiento de manchas difíciles, prendas de piel/alfombras).
+11. Sección de Contacto / Formulario de solicitud de recogida o presupuesto + CTA final fuerte (incluyendo opción directa de contacto por WhatsApp o teléfono).
+12. Footer profesional con horarios, dirección física, zonas de cobertura a domicilio y enlaces legales.
+
+Contenido que quiero transmitir:
+- Ahorro total de tiempo gracias al servicio puerta a puerta.
+- Seguridad y garantía total en prendas delicadas, piel y alfombras.
+- Rapidez real en los plazos de entrega.
+- Precios transparentes y muy competitivos.
+- Capacidad de respuesta ágil tanto para una prenda suelta como para grandes volúmenes de hostelería.
+
+Instrucciones de copy:
+- Copy comercial, claro, directo y elegante.
+- Evita clichés vacíos ("somos los mejores", "calidad insuperable sin más"). Usa datos concretos y beneficios tangibles (ej. "Entrega en 24-48h", "Tratamiento específico para cada fibra").
+- Titulares fuertes y fáciles de escanear.
+
+Instrucciones de implementación:
+- Crea una estructura de archivos simple y clara (ej. `src/components/sections/`, `src/components/ui/`, `src/data/content.js` para tener todos los textos centralizados y fáciles de editar).
+- Separa los componentes por secciones.
+- Usa datos centralizados en un archivo de configuración/contenido para que pueda cambiar textos, precios o testimonios sin tocar el JSX.
+- No sobrecargues la interfaz; usa iconos limpios (como `lucide-react`).
+- Añade transiciones suaves y detalles modernos (hover states, acordeón suave en FAQ) sin exagerar.
+
+Antes de escribir código:
+1. Analiza la estructura actual del proyecto.
+2. Dime qué archivos vas a crear o modificar.
+3. Propón un plan breve de arquitectura y diseño.
+4. Espera mi confirmación o procede directamente si tienes permiso, asegurando que el código quede listo para ejecutar.
+
+Cuando termines:
+- Indícame cómo levantarla en local.
+- Asegúrate de que funcione sin errores con `npm run dev`.
+- Prioriza especialmente el impacto visual del Hero, la claridad de los CTAs y la jerarquía visual de toda la página.
